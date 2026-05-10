@@ -32,6 +32,7 @@ public class CheckBox {
         List <WebElement>  check=driver.findElements(By.id("jajaj"));
         for (WebElement wb:check){
             String value =wb.getAttribute("value");
+            System.out.println(wb);
             if (value.equals("Football")){
                 wb.click();
                 break;
